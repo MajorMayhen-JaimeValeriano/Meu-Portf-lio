@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Profissional</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Ícones FontAwesome -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+</head>
+<body>
+    <!-- Efeito de luz no fundo -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Cabeçalho -->
+    <header>
+        <nav class="navbar">
+            <a href="#inicio" class="logo">Dev<span>Pro</span>.</a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="themeToggle" class="icon-btn" title="Mudar Tema">
+                    <i class="fa-solid fa-sun"></i>
+                </button>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-content reveal">
+            <span class="badge">Disponível para novos projetos</span>
+            <h1>Olá, sou o <span>Seu Nome</span></h1>
+            <h2 class="typing-container">Eu desenvolvo <span id="typingText"></span><span class="cursor">|</span></h2>
+            <p class="description">Especialista em criar interfaces modernas, sistemas web eficientes e experiências digitais centradas no utilizador.</p>
+            
+            <div class="hero-buttons">
+                <a href="#projetos" class="btn primary"><i class="fa-solid fa-code"></i> Explorar Projetos</a>
+                <a href="#contacto" class="btn secondary"><i class="fa-regular fa-paper-plane"></i> Entrar em Contacto</a>
+            </div>
+
+            <div class="social-links">
+                <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre e Competências -->
+    <section id="sobre" class="section reveal">
+        <h2 class="section-title">Sobre Mim & <span>Competências</span></h2>
+        <div class="about-grid">
+            <div class="about-text">
+                <p>Com foco na resolução de problemas reais através da tecnologia, combino design intuitivo com código limpo e escalável. Cada projeto é pensado para oferecer velocidade, segurança e excelente usabilidade em qualquer dispositivo.</p>
+                <div class="stats">
+                    <div class="stat-item">
+                        <h3>+10</h3>
+                        <p>Projetos Concluídos</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>100%</h3>
+                        <p>Foco em Qualidade</p>
+                    </div>
+                </div>
+            </div>
+            <div class="skills-box">
+                <div class="skill-tag"><i class="fa-brands fa-html5"></i> HTML5 Semântico</div>
+                <div class="skill-tag"><i class="fa-brands fa-css3-alt"></i> CSS3 / Grid / Flex</div>
+                <div class="skill-tag"><i class="fa-brands fa-js"></i> JavaScript ES6+</div>
+                <div class="skill-tag"><i class="fa-solid fa-mobile-screen"></i> Design Responsivo</div>
+                <div class="skill-tag"><i class="fa-solid fa-database"></i> Integração de APIs</div>
+                <div class="skill-tag"><i class="fa-brands fa-git-alt"></i> Git & GitHub</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projetos com Filtro -->
+    <section id="projetos" class="section reveal">
+        <h2 class="section-title">Projetos em <span>Destaque</span></h2>
+        
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="todos">Todos</button>
+            <button class="filter-btn" data-filter="web">Sistemas Web</button>
+            <button class="filter-btn" data-filter="design">Landing Pages</button>
+        </div>
+
+        <div class="projects-grid">
+            <!-- Projeto 1 -->
+            <article class="project-card" data-category="web">
+                <div class="card-header">
+                    <i class="fa-solid fa-folder-open folder-icon"></i>
+                    <div class="card-links">
+                        <a href="#" title="Código Fonte"><i class="fa-brands fa-github"></i></a>
+                        <a href="#" title="Ver Online"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <h3>Sistema de Gestão Administrativa</h3>
+                <p>Plataforma completa para organização de documentos, agenda semanal e controlo de tarefas institucionais.</p>
+                <div class="tags">
+                    <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                </div>
+                <button class="details-btn" onclick="openModal('Sistema de Gestão Administrativa', 'Desenvolvido para otimizar fluxos de trabalho diários. Inclui filtros de pesquisa rápida, exportação de relatórios e armazenamento automático no navegador.', 'HTML5, CSS3, JavaScript LocalStorage')">Ver Detalhes →</button>
+            </article>
+
+            <!-- Projeto 2 -->
+            <article class="project-card" data-category="design">
+                <div class="card-header">
+                    <i class="fa-solid fa-folder-open folder-icon"></i>
+                    <div class="card-links">
+                        <a href="#" title="Código Fonte"><i class="fa-brands fa-github"></i></a>
+                        <a href="#" title="Ver Online"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <h3>Landing Page Moderna</h3>
+                <p>Página institucional de alta velocidade com animações interativas e formulário integrado para captação de clientes.</p>
+                <div class="tags">
+                    <span>UI/UX</span><span>CSS3</span><span>JS</span>
+                </div>
+                <button class="details-btn" onclick="openModal('Landing Page Moderna', 'Interface projetada com foco em conversão e carregamento instantâneo em redes móveis. Totalmente adaptada para telemóveis, tablets e computadores.', 'HTML5, CSS Animations, JavaScript')">Ver Detalhes →</button>
+            </article>
+
+            <!-- Projeto 3 -->
+            <article class="project-card" data-category="web">
+                <div class="card-header">
+                    <i class="fa-solid fa-folder-open folder-icon"></i>
+                    <div class="card-links">
+                        <a href="#" title="Código Fonte"><i class="fa-brands fa-github"></i></a>
+                        <a href="#" title="Ver Online"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <h3>Dashboard Financeiro Interativo</h3>
+                <p>Painel de controlo de receitas e despesas com cálculos automáticos e visualização clara de metas mensais.</p>
+                <div class="tags">
+                    <span>JavaScript</span><span>CSS Grid</span>
+                </div>
+                <button class="details-btn" onclick="openModal('Dashboard Financeiro Interativo', 'Ferramenta prática para gestão financeira pessoal ou empresarial, com balanço em tempo real e categorização de gastos.', 'JavaScript ES6, CSS Variables')">Ver Detalhes →</button>
+            </article>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="section reveal">
+        <h2 class="section-title">Vamos <span>Conversar?</span></h2>
+        <form id="contactForm" class="contact-form">
+            <div class="input-group">
+                <input type="text" id="nome" placeholder="O teu nome completo" required>
+                <input type="email" id="email" placeholder="O teu melhor e-mail" required>
+            </div>
+            <textarea id="mensagem" rows="5" placeholder="Descreve o teu projeto ou ideia..." required></textarea>
+            <button type="submit" class="btn primary">Enviar Mensagem <i class="fa-solid fa-paper-plane"></i></button>
+            <p id="formFeedback" class="feedback"></p>
+        </form>
+    </section>
+
+    <footer>
+        <p>Desenvolvido com código limpo • © 2026 Jaime Valeriano</p>
+    </footer>
+
+    <!-- Janela Modal de Detalhes -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <h3 id="modalTitle">Título do Projeto</h3>
+            <p id="modalDesc">Descrição detalhada aqui.</p>
+            <div class="modal-tech">
+                <strong>Tecnologias:</strong> <span id="modalTech"></span>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
